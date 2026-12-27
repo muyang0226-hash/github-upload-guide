@@ -1,3 +1,4 @@
 # github-upload-guide
-用 Git 把文件上传到 GitHub 的步骤总结，Windows + PowerShell，附 Clash 代理配置和 Release 发布说明
-勿喷，这时给新手的教程，还在更新中
+A step-by-step guide to uploading files to GitHub with Git on Windows + PowerShell, including Clash proxy setup and how to publish a Release.
+
+Please be kind — this is a beginner-friendly tutorial, still being updated
